@@ -3,7 +3,7 @@ import base64
 from PIL import Image
 import torch
 from transformers import BlipProcessor, BlipForConditionalGeneration
-from google import genai
+import google.generativeai as genai
 from rembg import remove
 from dotenv import load_dotenv
 
