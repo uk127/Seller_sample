@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.pdb
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Flask uploads/temp files
+uploads/
+*.sqlite3
+
+# Environment variables
+.env
+
+# Jupyter Notebooks checkpoints
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# PyTorch / ML models cache
+*.pt
+*.bin
+*.ckpt
+*.h5
+
+# Transformers cache
+transformers/
+huggingface/

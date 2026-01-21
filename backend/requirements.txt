@@ -1,0 +1,8 @@
+flask==2.3.3
+flask-cors==4.0.0
+transformers==4.57.6
+torch==2.9.1
+pillow==12.1.0
+rembg==2.0.72
+google-generativeai
+python-dotenv
